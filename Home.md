@@ -1,10 +1,4 @@
-*insert Table of Content w/ links to other pages. Only 5 entries*
-
-<!DOCTYPE html>
 <html>
-<head>
-<title>Trade Net Trade & Portfolio Management Application Software Architecture</title>
-</head>
 <body>
 
 <h1>Trade Net Trade & Portfolio Management Application</h1>
